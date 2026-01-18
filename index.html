@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendari '26</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-size: 4px; 
+      font-family: "Lexend Zetta", sans-serif;
+      height: 100vh;
+      overflow: hidden; 
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr; 
+      height: 100vh;
+    }
+
+    /* --- BLOQUE IZQUIERDO --- */
+    .left-panel {
+      display: grid;
+      /* Cambiado a auto auto para que los elementos se apilen arriba */
+      grid-template-rows: auto auto; 
+      align-content: start; /* Alinea todo el contenido al inicio (arriba) */
+      padding: 15em 10em 15em 10em;
+      background-color: white;
+    }
+
+    .title-main {
+      font-size: 15em;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1;
+      margin-bottom: 2em; /* Espacio entre el título y los meses */
+    }
+
+    .months-grid {
+      display: grid;
+      gap: 20em 5em;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5em;
+      /* Eliminado el align-self: end */
+    }
+
+    .month-item {
+      font-size: 7em;
+      font-weight: 300;
+      text-transform: uppercase;
+      color: #333;
+    }
+
+    /* --- BLOQUE DERECHO --- */
+    .right-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; 
+      padding: 15em 10em 15em 10em;
+      background-color: #fff;
+    }
+
+    .big-year {
+      font-size: 65em;
+      font-weight: 900;
+      line-height: 0.8; 
+      letter-spacing: -0.05em;
+      margin-top: -0.1em;
+      text-align: right;
+    }
+
+    .print-instructions {
+      font-size: 3em; 
+      font-weight: 400;
+      line-height: 1.4;
+      max-width: 450px;
+      margin-left: auto; 
+      text-align: left; 
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="left-panel">
+      <h1 class="title-main">Calendari</h1>
+      
+      <div class="months-grid">
+        <div class="month-item">Gen.</div>
+        <div class="month-item">Febr.</div>
+        <div class="month-item">Març</div>
+        <div class="month-item">Abr.</div>
+        <div class="month-item">Maig</div>
+        <div class="month-item">Juny</div>
+        <div class="month-item">Jul.</div>
+        <div class="month-item">Ag.</div>
+        <div class="month-item">Set.</div>
+        <div class="month-item">Oct.</div>
+        <div class="month-item">Nov.</div>
+        <div class="month-item">Des.</div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="big-year">
+        20<br>26
+      </div>
+
+     
+    </div>
+
+  </div>
+
+</body>
+</html>
